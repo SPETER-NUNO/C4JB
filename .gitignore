@@ -1,0 +1,14 @@
+# Sensitive accounting data & SQLCipher databases
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.xls
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
